@@ -1,0 +1,22 @@
+G28
+G1 Y200  ;Start Position
+run sync.txt
+M6001 P100
+G4 P10000
+; Movement
+G0 X39.26 
+G0 Y105.26 
+run sync.txt
+G1 Z0
+G4 P7000
+run sync.txt
+M6003
+G0 X169.57 F1000
+run sync.txt
+M6002
+run sync.txt
+G1 Z260 
+run sync.txt
+M6000
+G28
+G1 Y200 ; Start Position

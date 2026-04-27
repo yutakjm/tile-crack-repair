@@ -1,0 +1,14 @@
+; Demo code - Homing, Relay, Solenoid sequence
+G28
+; Open Relay
+M6001 P100
+; Sync
+run sync.txt
+; Close Relay
+M6000
+; Sync
+run sync.txt
+; Open Solenoid
+M6003
+; Close Solenoid
+M6002

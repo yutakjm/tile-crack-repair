@@ -1,0 +1,17 @@
+G28
+G1 X0
+G1 Z0
+G1 X16
+G1 Y82
+run sync.txt
+G1 Y108
+run sync.txt
+G1 Y132
+run sync.txt
+G1 Y158
+run sync.txt
+G1 Y186
+run sync.txt
+G1 Z260
+G1 X260
+G28
